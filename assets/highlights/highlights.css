@@ -1,6 +1,10 @@
 .home-highlights {
+  --highlight-link-color: #0969c5;
   margin: 1.65rem 0 2.25rem;
   scroll-margin-top: 5.3rem;
+}
+html[data-theme="dark"] .home-highlights {
+  --highlight-link-color: #80bcff;
 }
 .home-highlights .hh-heading {
   display: flex;
@@ -45,6 +49,7 @@
   flex-direction: column;
   min-width: 0;
   color: var(--global-text-color, #222);
+  text-align: center;
   text-decoration: none;
 }
 .home-highlights .hh-frame {
@@ -83,12 +88,22 @@
 }
 .home-highlights .hh-title {
   margin-top: 0.55rem;
+  color: var(--highlight-link-color);
   font-size: 1.04rem;
   line-height: 1.25;
   font-weight: 600;
 }
+.home-highlights .hh-caption {
+  margin-top: 0.12rem;
+  font-size: 0.92rem;
+  line-height: 1.35;
+  color: var(--global-text-color, #222);
+}
 .home-highlights .hh-card:hover .hh-title,
-.home-highlights .hh-card:focus-visible .hh-title,
+.home-highlights .hh-card:focus-visible .hh-title {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
 .home-highlights .hh-motion:hover {
   color: var(--global-theme-color, #9c1389);
 }
