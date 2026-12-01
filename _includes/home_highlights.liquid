@@ -1,0 +1,91 @@
+<section class="home-highlights" id="highlights" aria-labelledby="highlights-title">
+  <div class="hh-heading">
+    <h2 id="highlights-title">Highlights</h2>
+    <button type="button" class="hh-motion" hidden aria-label="Pause previews" title="Pause previews">
+      <svg class="hh-pause-icon" focusable="false" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M7.5 5.5h3v13h-3zm6 0h3v13h-3z"/>
+      </svg>
+      <svg class="hh-play-icon" focusable="false" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M8 5.25v13.5L18 12z"/>
+      </svg>
+    </button>
+  </div>
+  <div class="hh-grid">
+    <a class="hh-card" href="https://github.com/Wujingqian/EventSpecPS">
+      <span class="hh-frame">
+        <img
+          class="hh-poster"
+          src="{{ '/assets/highlights/eventspecps-rig.webp' | relative_url }}"
+          alt="The EventSpecPS imaging rig in operation"
+          decoding="async"
+        >
+        <video
+          class="hh-video"
+          data-src="{{ '/assets/highlights/eventspecps-rig.mp4' | relative_url }}"
+          muted
+          playsinline
+          loop
+          preload="none"
+          aria-hidden="true"
+        ></video>
+      </span>
+      <span class="hh-title">EventSpecPS</span>
+    </a>
+    <a class="hh-card" href="https://github.com/Wujingqian/Dark-EvGS">
+      <span class="hh-frame">
+        <img
+          class="hh-poster"
+          src="{{ '/assets/highlights/dark-scenes.webp' | relative_url }}"
+          alt="Paired views of a lion, a house, and a baseball: low-light input on the left and bright ground truth on the right"
+          decoding="async"
+        >
+        <video
+          class="hh-video"
+          data-src="{{ '/assets/highlights/dark-scenes.mp4' | relative_url }}"
+          muted
+          playsinline
+          loop
+          preload="none"
+          aria-hidden="true"
+        ></video>
+      </span>
+      <span class="hh-title">Dark-EvGS</span>
+    </a>
+    <a class="hh-card" href="https://github.com/vignywang/SAMFeat">
+      <span
+        class="hh-frame"
+        role="img"
+        aria-label="SAMFeat network architecture and edge attention guidance from the paper, interleaved with real feature matches on façades, mountains, and a still life"
+      >
+        <img class="hh-slide hh-paper hh-current" src="{{ '/assets/highlights/samfeat-overview.webp' | relative_url }}" alt="" decoding="async">
+        <img
+          class="hh-slide"
+          src="{{ '/assets/research/samfeat/samfeat-matching-facades.webp' | relative_url }}"
+          width="525"
+          height="194"
+          alt=""
+          decoding="async"
+        >
+        <img class="hh-slide hh-paper" src="{{ '/assets/highlights/samfeat-edge-attention.webp' | relative_url }}" alt="" decoding="async">
+        <img
+          class="hh-slide"
+          src="{{ '/assets/research/samfeat/samfeat-matching-mountain.webp' | relative_url }}"
+          width="525"
+          height="187"
+          alt=""
+          decoding="async"
+        >
+        <img
+          class="hh-slide"
+          src="{{ '/assets/research/samfeat/samfeat-matching-still-life.webp' | relative_url }}"
+          width="525"
+          height="260"
+          alt=""
+          decoding="async"
+        >
+      </span>
+      <span class="hh-title">SAMFeat</span>
+    </a>
+  </div>
+</section>
+<script defer src="{{ '/assets/highlights/highlights.js' | relative_url | bust_file_cache }}"></script>

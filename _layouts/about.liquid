@@ -58,6 +58,7 @@ layout: default
 
     <!-- Selected papers -->
     {% if page.selected_papers %}
+      {% include home_highlights.liquid %}
       <h2>
         <a href="{{ '/publications/' | relative_url }}" style="color: inherit">Selected Publications</a>
       </h2>

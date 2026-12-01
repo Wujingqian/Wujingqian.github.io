@@ -46,6 +46,9 @@
 {% endif %}
 
 <!-- Styles -->
+{% if page.layout == 'about' and page.selected_papers %}
+  <link rel="stylesheet" href="{{ '/assets/highlights/highlights.css' | relative_url | bust_file_cache }}">
+{% endif %}
 
 {% if page.pseudocode %}
   <!-- pseudocode -->
