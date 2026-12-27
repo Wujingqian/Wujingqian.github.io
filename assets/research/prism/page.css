@@ -1800,7 +1800,8 @@ html:has(dialog[open]) {
 .photos .shot:before {
   width: max(100cqw, 100cqh);
   height: max(100cqw, 100cqh);
-  left: calc(50% - (max(100cqh, 100cqw) - 100cqw) * var(--offset, 0));
+  --crop-width: max(0px, 100cqh - 100cqw);
+  left: calc(50% - var(--crop-width) * var(--offset, 0));
   transition: filter 0.25s;
 }
 .photos .ferry {
