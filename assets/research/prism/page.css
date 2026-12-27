@@ -1800,15 +1800,16 @@ html:has(dialog[open]) {
 .photos .shot:before {
   width: max(100cqw, 100cqh);
   height: max(100cqw, 100cqh);
-  --crop-width: max(0px, 100cqh - 100cqw);
-  left: calc(50% - var(--crop-width) * var(--offset, 0));
   transition: filter 0.25s;
 }
-.photos .ferry {
-  --offset: 0.14;
+/* Anchor the same point of each square image to its shrinking frame. */
+.photos .ferry::before {
+  left: 64%;
+  transform: translate(-64%, -50%);
 }
-.photos .rain {
-  --offset: 0.19;
+.photos .rain::before {
+  left: 69%;
+  transform: translate(-69%, -50%);
 }
 .photos .chosen {
   flex-grow: 2.6;
