@@ -1027,8 +1027,10 @@ html:has(dialog[open]) {
   color: var(--body);
   font-size: 15px;
 }
+/* The production CSS compressor strips spaces around plus signs.
+   Use subtraction with negative offsets to preserve valid calc() syntax. */
 #focus {
-  width: min(94vw, 872px, calc(98dvh + 56px));
+  width: min(94vw, 872px, calc(98dvh - -56px));
 }
 .slot {
   margin-top: 14px;
@@ -1362,7 +1364,7 @@ html:has(dialog[open]) {
   margin-left: 0;
 }
 #focus:has(.optics) {
-  width: min(94vw, 872px, calc(94dvh + 52px));
+  width: min(94vw, 872px, calc(94dvh - -52px));
 }
 #focus .optics .stage {
   aspect-ratio: 1.5;
@@ -1534,15 +1536,15 @@ html:has(dialog[open]) {
     195deg,
     transparent calc(var(--dragon-light) - 22%),
     #0002 calc(var(--dragon-light) - 12%),
-    #000e calc(var(--dragon-light) + 12%),
-    black calc(var(--dragon-light) + 22%)
+    #000e calc(var(--dragon-light) - -12%),
+    black calc(var(--dragon-light) - -22%)
   );
   --focus-band: linear-gradient(
     100deg,
     black calc(var(--dragon-focus) - 12%),
     #000d calc(var(--dragon-focus) - 5%),
-    #0002 calc(var(--dragon-focus) + 6%),
-    transparent calc(var(--dragon-focus) + 12%)
+    #0002 calc(var(--dragon-focus) - -6%),
+    transparent calc(var(--dragon-focus) - -12%)
   );
 }
 .orbit {
@@ -1658,7 +1660,7 @@ html:has(dialog[open]) {
   background: linear-gradient(transparent 48%, #fffd 49% 51%, transparent 52%);
 }
 .joint {
-  --pad: calc(var(--grip) / 2 + 5px);
+  --pad: calc(var(--grip) / 2 - -5px);
   z-index: 2;
   left: clamp(var(--pad), var(--cut), 100% - var(--pad));
   top: clamp(var(--pad), var(--horizon), 100% - var(--pad));
@@ -1729,10 +1731,10 @@ html:has(dialog[open]) {
   translate: 0 -50%;
 }
 .west {
-  left: calc(var(--inset) + 8px);
+  left: calc(var(--inset) - -8px);
 }
 .east {
-  right: calc(var(--inset) + 8px);
+  right: calc(var(--inset) - -8px);
 }
 .axis-cues .north,
 .axis-cues .south {
@@ -1740,10 +1742,10 @@ html:has(dialog[open]) {
   translate: -50% 0;
 }
 .north {
-  top: calc(var(--inset) + 7px);
+  top: calc(var(--inset) - -7px);
 }
 .south {
-  bottom: calc(var(--inset) + 7px);
+  bottom: calc(var(--inset) - -7px);
 }
 .stage:has(.joint:is(:hover, .active)) .axis-cues span,
 .seam-x:is(:hover, :focus-visible, .active) ~ .axis-cues :is(.west, .east),
@@ -1798,7 +1800,7 @@ html:has(dialog[open]) {
 .photos .shot:before {
   width: max(100cqw, 100cqh);
   height: max(100cqw, 100cqh);
-  left: calc(50% + (100cqw - max(100cqh, 100cqw)) * var(--offset, 0));
+  left: calc(50% - (max(100cqh, 100cqw) - 100cqw) * var(--offset, 0));
   transition: filter 0.25s;
 }
 .photos .ferry {
