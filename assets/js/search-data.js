@@ -473,7 +473,7 @@ ninja.data = [{
         title: 'Custom_social',
         section: 'Socials',
         handler: () => {
-          window.open("https://xhslink.com/m/1MOni4PBFG", "_blank");
+          window.open("https://www.xiaohongshu.com/user/profile/5e120618000000000100207d", "_blank");
         },
       },{
       id: 'light-theme',
